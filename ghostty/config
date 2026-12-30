@@ -1,9 +1,0 @@
-theme = dracula
-font-family = "Iosevka Term Extended"
-font-size = 12
-font-feature = -calt
-#custom-shader = "ghostty-shaders/bettercrt.glsl"
-
-cursor-style = block
-cursor-style-blink = true
-

@@ -1,0 +1,5 @@
+ohmyzsh/ohmyzsh path:lib/git.zsh pin:0893db3e715cd36b26095739aa6ea546d6cf77fc
+ohmyzsh/ohmyzsh path:plugins/git pin:0893db3e715cd36b26095739aa6ea546d6cf77fc
+zsh-users/zsh-autosuggestions pin:85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
+zsh-users/zsh-syntax-highlighting pin:0c549153c86faeac6078497c9c34a4abb11da001
+romkatv/powerlevel10k path:powerlevel10k.zsh-theme pin:00919c410b0b831044202028b0d77caa1a3a2f5a
